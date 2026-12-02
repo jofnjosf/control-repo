@@ -6,7 +6,7 @@ mod 'puppetlabs-stdlib', '9.7.0'
 mod 'puppetlabs-apt', '9.1.0'
 
 mod 'influxdb'
-    :git => 'git@github.com:jofnjosf/influxdb.git'
+    :git => 'https://github.com/jofnjosf/influxdb.git'
     :branch => 'main'
 
 
